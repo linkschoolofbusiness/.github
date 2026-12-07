@@ -19,50 +19,13 @@ Our mission is to enable institutional growth through technology, innovation, se
 
 ## Our Expertise
 
-<table>
-<tr>
-<td width="50%" align="center">
 
-### 💻 Software Engineering
-Application development and digital products.
+<div align="center">
 
-</td>
-<td width="50%" align="center">
+<img src="link-expertise.svg" alt="Our Expertise — Systems & Software Engineering" width="100%">
 
-### 🔗 System Integrations
-Connected platforms and process automation.
+</div>
 
-</td>
-</tr>
-<tr>
-<td align="center">
-
-### 📊 Data & Analytics
-Data platforms and business intelligence.
-
-</td>
-<td align="center">
-
-### ☁️ Cloud Architecture
-Scalable and reliable cloud solutions.
-
-</td>
-</tr>
-<tr>
-<td align="center">
-
-### 🛡️ Application Security
-Secure development and technology governance.
-
-</td>
-<td align="center">
-
-### 🧠 Artificial Intelligence
-AI-powered solutions and digital innovation.
-
-</td>
-</tr>
-</table>
 
 ---
 
