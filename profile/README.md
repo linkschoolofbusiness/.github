@@ -42,11 +42,12 @@ Our mission is to enable institutional growth through technology, innovation, se
 
 ## Our Principles
 
-- Security by Design
-- Engineering Excellence
-- Continuous Improvement
-- Data-Driven Decisions
-- Institutional Innovation
+
+<div align="center">
+
+<img src="link-principles.svg" alt="Link School of Business — Our Principles" width="100%">
+
+</div>
 
 ---
 
