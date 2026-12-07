@@ -29,6 +29,17 @@ Our mission is to enable institutional growth through technology, innovation, se
 
 ---
 
+## Our Technology Stack
+
+<div align="center">
+
+<img src="link-technology-stack.svg" alt="Link School of Business — Technology Stack" width="100%">
+
+</div>
+
+---
+
+
 ## Our Principles
 
 - Security by Design
