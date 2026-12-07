@@ -1,15 +1,13 @@
 
+
 <div align="center">
 
-# LINK SCHOOL OF BUSINESS
-
-### SYSTEMS & SOFTWARE ENGINEERING
-
-**Building the digital ecosystem of Link School of Business.**
+<img src="link-banner.svg" alt="Link School of Business — Systems & Software Engineering" width="100%">
 
 [Institutional Website](https://lsb.edu.br/)
 
 </div>
+
 
 ---
 
