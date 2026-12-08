@@ -53,22 +53,9 @@ Our mission is to enable institutional growth through technology, innovation, se
 
 ## Global Operations
 
-<table>
-<tr>
-<td width="50%" align="center">
-
-### 🇧🇷 São Paulo
-Brazil
-
-</td>
-<td width="50%" align="center">
-
-### 🇺🇸 Miami
-United States
-
-</td>
-</tr>
-</table>
+<div align="center">
+  <img src="link-global-operations.svg" alt="Global Operations — São Paulo and Miami" width="100%">
+</div>
 
 ---
 
